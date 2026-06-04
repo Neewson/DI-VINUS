@@ -1,0 +1,6 @@
+{
+  "name": "Gerador de Arte Bíblica IA",
+  "description": "Crie belas artes sob medida com versículos bíblicos e estilos customizados usando inteligência artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
